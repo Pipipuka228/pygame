@@ -35,10 +35,10 @@ while flag_play:
             if event.button == 4:
                 x1, y1 = pg.mouse.get_pos()
                 dist = math.sqrt((x1 - x) ** 2 + (y1 - y) ** 2)
-                    if dist <= r:
-                        r += 1
-                    if r >= R_MAX:
-                        r = R_MAX
+                if dist <= r:
+                    r += 1
+                if r >= R_MAX:
+                    r = R_MAX
 
             if event.button == 5:
                 r -= 1
