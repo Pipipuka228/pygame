@@ -65,7 +65,7 @@ while flag_play:
         speed_2 = -speed_2
         y2 = 350
 
-    if x2 <= -BALL_1_WIDHT:
+    if x2 <= -BALL_2_WIDHT:
         speed_2 = -speed_2
         y2 = 100
 
