@@ -49,3 +49,4 @@ while flag_play:
     pg.draw.rect(screen, ORANGE, (x, y, a, a))
 
     pg.display.update()  # обновляем окно
+# bimbimbambam
