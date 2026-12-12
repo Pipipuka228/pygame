@@ -63,3 +63,4 @@ while flag_play:
     pg.draw.circle(screen, color, (x, y), r)  # рисуем новый, сдвинутый круг
 
     pg.display.update()  # обновляем окно
+# bimbimbambam
