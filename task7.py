@@ -49,6 +49,7 @@ pg.draw.rect(background, GRAY, (0, 350, WIN_WIDTH, 100))
 sharik = []
 sharik.append(Sharik())
 sharik.append(Sharik())
+cnt = 0
 
 screen.blit(background, (0, 0))
 for elem in sharik:
@@ -57,6 +58,7 @@ pg.display.update()  # обновляем окно, чтобы отобрази�
 
 flag_play = True
 while flag_play:
+    cnt += 1
     clock.tick(FPS)
 
     for event in pg.event.get():
@@ -68,8 +70,9 @@ while flag_play:
         break
 
     pressed = pg.mouse.get_pressed()
-    if pressed[0]:
+    if pressed[0] and cnt >= 15:
         sharik.append(Sharik())
+        cnt = 0
     screen.blit(background, (0, 0))
     for elem in sharik:
         elem.move()
